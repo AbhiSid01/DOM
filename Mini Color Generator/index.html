@@ -1,18 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Color Palette Generator</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <main>
-    <h1>🎨 Color Palette</h1>
-    <button id="generate">Generate Colors</button>
+  <main class="app">
+    <header>
+      <h1>🎨 Color Palette Generator</h1>
+      <p class="subtitle">Click generate to create random colors</p>
+    </header>
 
-    <div class="palette"></div>
-    <p class="toast">Copied!</p>
+    <button id="generate">Generate Palette</button>
+
+    <section class="palette"></section>
+
+    <footer>
+      <p class="toast">Copied!</p>
+      <small>Click a color to copy its HEX code</small>
+    </footer>
   </main>
 
   <script src="script.js"></script>
