@@ -3,7 +3,7 @@ const button = document.querySelector("#generate");
 const toast = document.querySelector(".toast");
 
 function randomColor() {
-  return "#" + Math.floor(Math.random() * 16777215).toString(16);
+  return "#" + Math.floor(Math.random() * 16777215).toString(16).padStart(6, "0");
 }
 
 function showColors() {
@@ -30,7 +30,7 @@ function showToast() {
   toast.style.opacity = 1;
   setTimeout(() => {
     toast.style.opacity = 0;
-  }, 1000);
+  }, 1200);
 }
 
 button.addEventListener("click", showColors);
