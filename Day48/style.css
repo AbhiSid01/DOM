@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background: radial-gradient(circle at top, #020617, #000);
+  cursor: none;
+}
+
+
+#cursor{
+    height:60px;
+    position: fixed;
+    transform: translate(-50%,-50%);
+    
+}

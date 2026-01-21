@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+   background: radial-gradient(circle at top, #020617, #000);
+}
+
+
+main{
+    height: 100%;
+    width: 100%;
+    background: radial-gradient(circle at top, #020617, #000);
+    display: flex;
+    padding: 20px;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.card{
+    height: 300px;
+    width: 250px;
+    background: linear-gradient(135deg, #ffffff, #f1f5f9);
+    border-radius: 16px;
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.45);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 35px 70px rgba(0, 0, 0, 0.6);
+}
+
+.card img{
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #2563eb;
+    box-shadow: 0 12px 25px rgba(37, 99, 235, 0.35);
+}
+.card h3{
+    margin-top: 14px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #020617;
+    white-space: nowrap;
+}
+.card h5 {
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #475569;
+}
+.card p {
+  margin-top: 12px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #334155;
+}
+

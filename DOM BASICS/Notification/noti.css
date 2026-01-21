@@ -1,0 +1,27 @@
+.parent {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+
+.notification {
+ 
+  top: 20px;
+  right: 20px;
+
+  background-color: #111827;
+  color: #e5e7eb;
+
+  padding: 12px 18px;
+  border-radius: 8px;
+
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
